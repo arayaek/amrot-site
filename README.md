@@ -9,5 +9,5 @@ Commit `index.html`, `Amrot_Logo.png`, `logo.svg`, and `.nojekyll` to the reposi
 ## Content notes
 
 - The contact email is `info@amrot.com`.
-- ORCSERVE links to the existing product site.
+- Orcserve links to the existing product site.
 - Selected experience is explicitly presented as experience of Amrot's principal.
